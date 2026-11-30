@@ -1,0 +1,5 @@
+model_key,benchmark,root_class,num_levels,level_strides,level_windows,total_params,total_params_m,trainable_params,ckpt_size_mb
+antmaze_l2,AntMaze,HJEPA,2,"[1, 2]","[1, 1]",23554022,23.554,23554022,94.57
+antmaze_l3,AntMaze,HJEPA,3,"[1, 2, 2]","[1, 1, 1]",34758834,34.759,34758834,139.54
+cube_l2,OGB Cube,HJEPA,2,"[1, 2]","[1, 1]",23222864,23.223,23222864,93.24
+cube_l3,OGB Cube,HJEPA,3,"[1, 2, 2]","[1, 1, 1]",35157532,35.158,35157532,141.14

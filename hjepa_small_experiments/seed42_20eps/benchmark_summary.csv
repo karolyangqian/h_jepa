@@ -1,0 +1,5 @@
+Model,model_key,Episodes,Solved,Success Rate (%),SE (%),Mean Steps (Solved),Mean Steps (All),Mean Wall Time (s),Mean FPS,Mean RTF (%),Mean Replan (s),Peak VRAM (MB)
+AntMaze (L=2),antmaze_l2,5,2/5,40.0,21.9,239.5,305.8,216.44,1.41,14.08,6.362,791.1
+AntMaze (L=3),antmaze_l3,5,3/5,60.0,21.9,206.7,264.0,185.78,1.41,14.07,6.342,872.1
+OGB Cube (L=2),cube_l2,5,4/5,80.0,17.9,14.5,17.6,8.4,2.06,10.3,2.628,531.9
+OGB Cube (L=3),cube_l3,5,5/5,100.0,0.0,14.4,14.4,7.07,2.04,10.22,2.5,938.6

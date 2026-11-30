@@ -1,0 +1,21 @@
+model_key,benchmark,levels,episode_idx,dataset_episode_id,seed,success,steps_executed,eval_budget,steps_to_success,sim_dt_s,sim_time_s,wall_time_s,rtf_pct,fps,num_replan_calls,mean_replan_latency_s,mean_sim_step_latency_ms,peak_vram_mb,video_path,num_solver_records
+antmaze_l2,AntMaze,2,0,0,42,True,245,350,245.0,0.1,24.5,183.0319,13.3856,1.3386,25,6.64,66.984,791.11,/content/drive/MyDrive/hjepa_small_experiments/seed42_20eps/videos/antmaze_l2/ep_00_SUCCESS.mp4,50
+antmaze_l2,AntMaze,2,1,1,43,False,350,350,,0.1,35.0,263.3466,13.2905,1.329,35,6.8098,69.146,791.11,/content/drive/MyDrive/hjepa_small_experiments/seed42_20eps/videos/antmaze_l2/ep_01_FAIL.mp4,67
+antmaze_l2,AntMaze,2,2,2,44,True,234,350,234.0,0.1,23.4,179.1928,13.0586,1.3059,24,6.7905,66.98,791.11,/content/drive/MyDrive/hjepa_small_experiments/seed42_20eps/videos/antmaze_l2/ep_02_SUCCESS.mp4,48
+antmaze_l2,AntMaze,2,3,3,45,False,350,350,,0.1,35.0,223.3051,15.6736,1.5674,35,5.6411,71.865,791.11,/content/drive/MyDrive/hjepa_small_experiments/seed42_20eps/videos/antmaze_l2/ep_03_FAIL.mp4,67
+antmaze_l2,AntMaze,2,4,4,46,False,350,350,,0.1,35.0,233.2989,15.0022,1.5002,35,5.9288,71.644,791.11,/content/drive/MyDrive/hjepa_small_experiments/seed42_20eps/videos/antmaze_l2/ep_04_FAIL.mp4,67
+antmaze_l3,AntMaze,3,0,0,42,True,222,350,222.0,0.1,22.2,168.6725,13.1616,1.3162,23,6.6585,67.771,872.14,/content/drive/MyDrive/hjepa_small_experiments/seed42_20eps/videos/antmaze_l3/ep_00_SUCCESS.mp4,69
+antmaze_l3,AntMaze,3,1,1,43,True,200,350,200.0,0.1,20.0,147.6503,13.5455,1.3546,20,6.6865,67.105,872.14,/content/drive/MyDrive/hjepa_small_experiments/seed42_20eps/videos/antmaze_l3/ep_01_SUCCESS.mp4,60
+antmaze_l3,AntMaze,3,2,2,44,True,198,350,198.0,0.1,19.8,142.8534,13.8604,1.386,20,6.4506,67.468,872.14,/content/drive/MyDrive/hjepa_small_experiments/seed42_20eps/videos/antmaze_l3/ep_02_SUCCESS.mp4,60
+antmaze_l3,AntMaze,3,3,3,45,False,350,350,,0.1,35.0,235.9188,14.8356,1.4836,35,5.9879,73.378,872.14,/content/drive/MyDrive/hjepa_small_experiments/seed42_20eps/videos/antmaze_l3/ep_03_FAIL.mp4,95
+antmaze_l3,AntMaze,3,4,4,46,False,350,350,,0.1,35.0,233.8264,14.9684,1.4968,35,5.9279,73.392,872.14,/content/drive/MyDrive/hjepa_small_experiments/seed42_20eps/videos/antmaze_l3/ep_04_FAIL.mp4,95
+cube_l2,OGB Cube,2,0,152,42,True,14,30,14.0,0.05,0.7,8.4609,8.2733,1.6547,2,3.2285,152.375,531.92,/content/drive/MyDrive/hjepa_small_experiments/seed42_20eps/videos/cube_l2/ep_00_SUCCESS.mp4,3
+cube_l2,OGB Cube,2,1,26,43,True,15,30,15.0,0.05,0.75,6.822,10.9938,2.1988,2,2.3301,151.344,531.92,/content/drive/MyDrive/hjepa_small_experiments/seed42_20eps/videos/cube_l2/ep_01_SUCCESS.mp4,3
+cube_l2,OGB Cube,2,2,115,44,True,15,30,15.0,0.05,0.75,7.1748,10.4533,2.0907,2,2.5334,147.528,531.92,/content/drive/MyDrive/hjepa_small_experiments/seed42_20eps/videos/cube_l2/ep_02_SUCCESS.mp4,3
+cube_l2,OGB Cube,2,3,46,45,False,30,30,,0.05,1.5,12.0318,12.4669,2.4934,3,2.2712,179.139,531.92,/content/drive/MyDrive/hjepa_small_experiments/seed42_20eps/videos/cube_l2/ep_03_FAIL.mp4,5
+cube_l2,OGB Cube,2,4,38,46,True,14,30,14.0,0.05,0.7,7.5273,9.2994,1.8599,2,2.7755,150.309,531.92,/content/drive/MyDrive/hjepa_small_experiments/seed42_20eps/videos/cube_l2/ep_04_SUCCESS.mp4,3
+cube_l3,OGB Cube,3,0,152,42,True,14,30,14.0,0.05,0.7,6.8042,10.2878,2.0576,2,2.4031,152.008,918.69,/content/drive/MyDrive/hjepa_small_experiments/seed42_20eps/videos/cube_l3/ep_00_SUCCESS.mp4,3
+cube_l3,OGB Cube,3,1,26,43,True,15,30,15.0,0.05,0.75,6.9924,10.7259,2.1452,2,2.4187,150.962,938.63,/content/drive/MyDrive/hjepa_small_experiments/seed42_20eps/videos/cube_l3/ep_01_SUCCESS.mp4,3
+cube_l3,OGB Cube,3,2,115,44,True,14,30,14.0,0.05,0.7,7.2248,9.6888,1.9378,2,2.6095,152.479,938.63,/content/drive/MyDrive/hjepa_small_experiments/seed42_20eps/videos/cube_l3/ep_02_SUCCESS.mp4,3
+cube_l3,OGB Cube,3,3,46,45,True,15,30,15.0,0.05,0.75,6.7162,11.167,2.2334,2,2.2623,154.15,938.63,/content/drive/MyDrive/hjepa_small_experiments/seed42_20eps/videos/cube_l3/ep_03_SUCCESS.mp4,3
+cube_l3,OGB Cube,3,4,38,46,True,14,30,14.0,0.05,0.7,7.5995,9.2111,1.8422,2,2.8046,151.243,938.63,/content/drive/MyDrive/hjepa_small_experiments/seed42_20eps/videos/cube_l3/ep_04_SUCCESS.mp4,3

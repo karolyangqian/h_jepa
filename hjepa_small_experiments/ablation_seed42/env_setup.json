@@ -1,0 +1,15 @@
+{
+  "timestamp_utc": "2026-11-30T15:30:36Z",
+  "python_version": "3.13.16",
+  "ram_total_gb": 52.96,
+  "gpu": {
+    "cuda_available": true,
+    "gpu_name": "NVIDIA L4",
+    "vram_total_gb": 22.03,
+    "vram_free_gb": 21.84,
+    "bf16_supported": true,
+    "cuda_version": "13.0"
+  },
+  "run1_baseline_detected": true,
+  "artifacts_dir": "/content/drive/MyDrive/hjepa_small_experiments/ablation_seed42"
+}

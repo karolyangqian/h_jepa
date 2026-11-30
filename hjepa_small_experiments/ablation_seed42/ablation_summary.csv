@@ -1,0 +1,11 @@
+model_key,Benchmark,regime_key,Regime,Backprop,Prec,SR (%),SE (%),Delta SR,Mean Replan (ms),P95 Replan (ms),Speedup (x),Mean Wall (s),RTF (%),Peak VRAM (MB),Beats <=180ms
+antmaze_l3,Visual AntMaze (L=3),gd_cold_90,GD Cold-90 (Paper),Yes,FP32,60.0,21.9,0.0,6272.5,8762.8,1.0,183.35,14.26,872.1,NO
+antmaze_l3,Visual AntMaze (L=3),gd_warm_20,GD Warm-20 (Orin Edge),Yes,FP16,60.0,21.9,0.0,2763.1,3269.3,2.27,81.79,28.91,383.7,NO
+antmaze_l3,Visual AntMaze (L=3),cem_fwd,CEM Forward (No Backprop),NO,FP16,20.0,17.9,-40.0,365.3,457.1,17.17,32.99,96.68,446.2,<=600ms
+antmaze_l3,Visual AntMaze (L=3),mppi_fwd,MPPI Forward (FPGA Target),NO,FP16,0.0,0.0,-60.0,167.8,215.5,37.38,29.09,120.33,333.7,YES
+antmaze_l3,Visual AntMaze (L=3),mppi_w8a8_sim,MPPI + INT8 W8A8 (FPGA Sim),NO,INT8-Sim,0.0,0.0,-60.0,310.5,403.8,20.2,34.2,102.34,335.0,<=600ms
+cube_l3,OGBench Cube (L=3),gd_cold_90,GD Cold-90 (Paper),Yes,FP32,100.0,0.0,0.0,2347.5,3209.1,1.0,6.89,10.49,938.6,NO
+cube_l3,OGBench Cube (L=3),gd_warm_20,GD Warm-20 (Orin Edge),Yes,FP16,40.0,21.9,-60.0,1008.8,1600.2,2.33,6.42,18.3,333.4,NO
+cube_l3,OGBench Cube (L=3),cem_fwd,CEM Forward (No Backprop),NO,FP16,0.0,0.0,-100.0,151.8,245.5,15.46,4.98,30.12,402.1,YES
+cube_l3,OGBench Cube (L=3),mppi_fwd,MPPI Forward (FPGA Target),NO,FP16,20.0,17.9,-80.0,85.6,127.8,27.42,4.24,31.45,335.7,YES
+cube_l3,OGBench Cube (L=3),mppi_w8a8_sim,MPPI + INT8 W8A8 (FPGA Sim),NO,INT8-Sim,20.0,17.9,-80.0,147.8,216.0,15.89,4.42,30.12,487.4,YES
